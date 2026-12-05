@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coraline - Personajes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-clara">
+
+  <header class="header-principal">
+    <div class="logo-contenedor">
+      <a href="index.html">
+        <img src="resources/COR_Logo_WHITE.png" alt="Logotipo Coraline" class="logo">
+      </a>
+    </div>
+
+    <nav class="navegacion">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="personajes.html">Personajes</a></li>
+        <li><a href="making-of.html">Making of</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    <section class="seccion-detalle-personaje fade-scroll">
+      <div class="columna-perfil-izq">
+        <img id="pj-foto" src="resources/FOTO PJ.png" alt="Retrato de Coraline Jones" class="foto-perfil">
+        <h1 id="pj-nombre">CORALINE JONES</h1>
+        <p id="pj-resumen" class="resumen-personaje">
+          Decidida, aventurera y de carácter fuerte. Se muda al Palacio Rosa, donde se siente sola porque sus padres
+          están ocupados. Sus vecinos la llaman “Caroline”.
+        </p>
+
+        <div class="ficha-datos">
+          <div class="dato-fila">
+            <span class="dato-label">APODOS</span>
+            <div id="pj-apodos" class="dato-valores">
+              <p>Caroline (por Sr. Bobinski y April Spink)</p>
+              <p>Jonesy (por Wybie Lovat)</p>
+            </div>
+          </div>
+          <div class="dato-fila">
+            <span class="dato-label">EDAD</span>
+            <span id="pj-edad" class="dato-valor">11 años</span>
+          </div>
+          <div class="dato-fila">
+            <span class="dato-label">ESTATUS</span>
+            <span id="pj-estatus" class="dato-valor">Viva</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="columna-perfil-der">
+        <blockquote id="pj-cita" class="cita-personaje">
+          «Y no me gusta ser<br>
+          espiada, ni por tontos<br>
+          locos ni sus gatos.»
+        </blockquote>
+
+        <h2>ACERCA DE</h2>
+        <p id="pj-acerca">
+          Coraline Jones es la protagonista principal de <strong>Coraline</strong>. Es una aventurera inteligente,
+          ingeniosa,
+          valiente, perspicaz, franca, luchadora y curiosa que se mudó desde Pontiac (Michigan) con sus padres a los
+          apartamentos Pink Palace, en Ashland (Oregón). Como sus padres están siempre trabajando y le prestan poca
+          atención, Coraline se siente cada vez más aburrida y abandonada, por lo que decide convertirse en exploradora
+          de su nuevo hogar.
+        </p>
+
+        <h2>PERSONALIDAD</h2>
+        <p id="pj-personalidad">
+          Es una niña curiosa, inteligente, rebelde, ingeniosa y aventurera. Es decidida y valiente. Desconfía
+          especialmente de sus padres porque siente que no cumplen sus promesas. Coraline odia que los adultos no la
+          tomen en serio ni la escuchen. También le molesta muchísimo que confundan su nombre con «Caroline». Aunque intenta
+          parecer madura, Coraline conserva actitudes infantiles y una gran imaginación. Para ella, ser valiente significa
+          hacer algo incluso cuando te asusta.
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion-wireframe-cards fade-scroll">
+      <div class="card-boceto-laika">
+        <img src="resources/1750427828-laika_home_c-11_sketches_cor_desktop_1 1.png" alt="Boceto de producción de Coraline Jones">
+      </div>
+      <div class="card-boceto-laika">
+        <img src="resources/1750425175-cor_c11floatingtext_sketch_dad_1184x666px 1.png" alt="Boceto de producción de Charlie Jones">
+      </div>
+      <div class="card-boceto-laika">
+        <img src="resources/679165dafe678c2074c17822_coraline_concept_art_miss_forcible 1.png" alt="Boceto conceptual de Miss Forcible y Miss Spink">
+      </div>
+    </section>
+
+    <section class="seccion-otros-personajes fade-scroll">
+      <h2>Otros personajes</h2>
+      <div class="lista-otros-personajes" id="grilla-otros-personajes">
+        <div class="personaje-mini fade-scroll" data-id="mel" role="button" tabindex="0" title="Ver perfil de Mel Jones">
+          <div class="marco-avatar-circular">
+            <img src="resources/Rectangle 604 (1).png" alt="Mel Jones" class="foto-avatar">
+          </div>
+          <p><strong>Mel Jones</strong></p>
+        </div>
+        <div class="personaje-mini fade-scroll" data-id="charlie" role="button" tabindex="0" title="Ver perfil de Charlie Jones">
+          <div class="marco-avatar-circular">
+            <img src="resources/Rectangle 604 (2).png" alt="Charlie Jones" class="foto-avatar">
+          </div>
+          <p><strong>Charlie Jones</strong></p>
+        </div>
+        <div class="personaje-mini fade-scroll" data-id="wybie" role="button" tabindex="0" title="Ver perfil de Wybie Lovat">
+          <div class="marco-avatar-circular">
+            <img src="resources/1750425175-cor_c11floatingtext_sketch_wybie_1184x666px 1.png" alt="Wybie Lovat" class="foto-avatar">
+          </div>
+          <p><strong>Wybie Lovat</strong></p>
+        </div>
+        <div class="personaje-mini fade-scroll" data-id="otra_madre" role="button" tabindex="0" title="Ver perfil de La Otra Madre">
+          <div class="marco-avatar-circular">
+            <img src="resources/Rectangle 604 (5).png" alt="La Otra Madre" class="foto-avatar">
+          </div>
+          <p><strong>La Otra Madre</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-principal">
+    <div class="footer-logo">
+      <img src="resources/COR_Logo_WHITE.png" alt="Logotipo Coraline blanco" class="logo">
+    </div>
+
+    <ul class="redes-sociales">
+      <li><a href="https://tiktok.com" target="_blank">TikTok</a></li>
+      <li><a href="https://telegram.org" target="_blank">Telegram</a></li>
+      <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+      <li><a href="https://pinterest.com" target="_blank">Pinterest</a></li>
+    </ul>
+
+    <p class="copyright-texto"></p>
+  </footer>
+
+</body>
+
+</html>

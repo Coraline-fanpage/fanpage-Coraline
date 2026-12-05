@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coraline - Descubre el Mundo Secreto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header-principal">
+    <div class="logo-contenedor">
+      <a href="index.html">
+        <img src="resources/COR_Logo_WHITE.png" alt="Logotipo Coraline" class="logo">
+      </a>
+    </div>
+
+    <nav class="navegacion">
+      <ul class="nav-links">
+        <li><a href="personajes.html">Personajes</a></li>
+        <li><a href="making-of.html">Making of</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion-hero fade-scroll" id="inicio">
+      <div class="hero-contenido">
+        <h1 class="titulo-hero">DESCUBRE EL MUNDO DE CORALINE</h1>
+        <p class="descripcion-hero">
+          Mientras explora su antigua casa, Coraline descubre una puerta secreta que da acceso a un mundo fantástico,
+          pero quedarse en ese mundo implica hacer un sacrificio escalofriante.
+        </p>
+        <a href="https://www.youtube.com/watch?v=m9bOpeuvNwY" class="btn-trailer" id="btn-ver-trailer">VER TRÁILER</a>
+      </div>
+
+      <div class="hero-imagen">
+        <img src="resources/Rectangle 602.png" alt="Coraline asomándose a la pequeña puerta secreta">
+      </div>
+    </section>
+
+    <section class="seccion-personajes" id="personajes">
+      <div class="encabezado-seccion fade-scroll">
+        <p class="subtitulo-destacado">DETRÁS DE LOS OJOS DE BOTÓN</p>
+        <h2>CONOCE A LOS PERSONAJES</h2>
+      </div>
+
+      <div class="contenedor-tarjetas">
+        <article class="tarjeta-personaje fade-scroll">
+          <img src="resources/FOTO PJ.png" alt="Coraline Jones con su impermeable amarillo">
+          <div class="tarjeta-info">
+            <h3>Coraline Jones</h3>
+            <p>La protagonista</p>
+            <a href="personajes.html" class="btn-tarjeta">VER MÁS</a>
+          </div>
+        </article>
+
+        <article class="tarjeta-personaje fade-scroll">
+          <img src="resources/Rectangle 604 (1).png" alt="Mel Jones, madre de Coraline con taza de café">
+          <div class="tarjeta-info">
+            <h3>Mel Jones</h3>
+            <p>Madre de Coraline</p>
+            <a href="personajes.html" class="btn-tarjeta">VER MÁS</a>
+          </div>
+        </article>
+
+        <article class="tarjeta-personaje fade-scroll">
+          <img src="resources/Rectangle 604 (2).png" alt="Charlie Jones, padre de Coraline con lentes">
+          <div class="tarjeta-info">
+            <h3>Charlie Jones</h3>
+            <p>Padre de Coraline</p>
+            <a href="personajes.html" class="btn-tarjeta">VER MÁS</a>
+          </div>
+        </article>
+
+        <article class="tarjeta-personaje fade-scroll">
+          <img src="resources/1750425175-cor_c11floatingtext_sketch_wybie_1184x666px 1.png" alt="Boceto de Wybie Lovat">
+          <div class="tarjeta-info">
+            <h3>Wybie Lovat</h3>
+            <p>El amigo vecino</p>
+            <a href="personajes.html" class="btn-tarjeta">VER MÁS</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion-laika fade-scroll" id="makingof">
+      <div class="contenedor-laika">
+        <div class="laika-texto">
+          <h2>INSIDE LAIKA</h2>
+          <h3>Character Animation - Coraline Jones</h3>
+          <p>
+            Conoce el minucioso proceso artesanal detrás de las figuras de stop-motion creadas por los estudios Laika.
+            Cada marioneta cuenta con cientos de piezas intercambiables elaboradas totalmente a mano.
+          </p>
+          <p>
+            Desde la ropa cosida a escala hasta los diminutos ojos de botón, cada detalle aporta realismo y misterio a
+            la
+            historia.
+          </p>
+          <a href="making-of.html" class="btn-enlace">CONOCER MÁS</a>
+        </div>
+
+        <div class="laika-imagen">
+          <img src="resources/IMAGEN.png" alt="Proceso de animación de marioneta de Coraline en Laika Studios">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion-galeria-preview fade-scroll" id="galeria">
+      <div class="galeria-grid-preview">
+        <div class="galeria-col-izq">
+          <img src="resources/Rectangle 604 (5).png" alt="Otra Madre cosiendo botones a Coraline">
+        </div>
+
+        <div class="galeria-col-der">
+          <img src="resources/Rectangle 604 (4).png" alt="Coraline observando la sombra de la Otra Madre">
+          <img src="resources/Rectangle 604 (3).png" alt="Cena en el mundo fantástico con los Otros Padres">
+        </div>
+      </div>
+
+      <div class="galeria-pie">
+        <h2>GALERÍA</h2>
+        <a href="galeria.html" class="btn-enlace">VER MÁS</a>
+      </div>
+    </section>
+
+    <section class="seccion-banner fade-scroll">
+      <img src="resources/IMAGEN (1).png" alt="Coraline y Wybie asomándose al pozo" class="banner-full">
+    </section>
+  </main>
+
+  <div class="modal-trailer" id="modal-trailer" role="dialog" aria-modal="true" aria-label="Tráiler de Coraline">
+    <div class="modal-trailer-caja">
+      <button class="btn-cerrar-modal" aria-label="Cerrar tráiler">&times;</button>
+      <div class="modal-video-marco"></div>
+    </div>
+  </div>
+
+  <footer class="footer-principal">
+    <div class="footer-logo">
+      <img src="resources/COR_Logo_WHITE.png" alt="Logotipo Coraline blanco" class="logo">
+    </div>
+
+    <ul class="redes-sociales">
+      <li><a href="https://tiktok.com" target="_blank">TikTok</a></li>
+      <li><a href="https://telegram.org" target="_blank">Telegram</a></li>
+      <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+      <li><a href="https://pinterest.com" target="_blank">Pinterest</a></li>
+    </ul>
+
+    <p class="copyright-texto"></p>
+  </footer>
+
+</body>
+
+</html>
